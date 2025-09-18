@@ -1,5 +1,5 @@
-CREATE DATABASE product_db;
-USE product_db;
+CREATE DATABASE inventorymanagement;
+USE inventorymanagement;
 
 CREATE TABLE products (
     id INT(11) AUTO_INCREMENT PRIMARY KEY,
